@@ -1,7 +1,9 @@
 <p align="center">
 <img width="9000" height="354" alt="image" src="https://github.com/user-attachments/assets/60df66c8-749b-4425-bc74-e7c76835b6a8" />
 <p align="center">
-<img width="734" height="441" alt="1000005088" src="https://github.com/user-attachments/assets/9f7ca8b2-6ddc-42b5-9b6f-b39f34b21d87" />
+<img width="736" height="552" alt="1000005234" src="https://github.com/user-attachments/assets/914cfa35-7f37-48fb-9d62-51fb15f19c03" />
+
+
   <p align="center">
 rarely on pt unless oomf forces me to get on
 
