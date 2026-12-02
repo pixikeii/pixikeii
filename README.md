@@ -5,7 +5,7 @@
 
 
   <p align="center">
-rarely on pt unless oomf forces me to get on
+${\color{#f5cf53}(rarely\ on\ pt\ unless\${\color{##9E70CC}( oomf\ forces\ me\ to\ get\ on\
 
 
 
